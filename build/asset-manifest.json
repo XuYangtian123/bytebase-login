@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/bytebase-login/static/css/main.ea550250.css",
+    "main.js": "/bytebase-login/static/js/main.f8a42b79.js",
+    "index.html": "/bytebase-login/index.html",
+    "main.ea550250.css.map": "/bytebase-login/static/css/main.ea550250.css.map",
+    "main.f8a42b79.js.map": "/bytebase-login/static/js/main.f8a42b79.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ea550250.css",
+    "static/js/main.f8a42b79.js"
+  ]
+}
